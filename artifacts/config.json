@@ -1,0 +1,27 @@
+{
+    "model": {
+        "type": "logistic_regression",
+        "params": {
+            "C": 0.1,
+            "penalty": "l2",
+            "solver": "lbfgs",
+            "max_iter": 1000
+        }
+    },
+    "threshold": 0.6,
+    "features": [
+        "GP",
+        "MIN",
+        "PTS",
+        "FG%",
+        "FT%",
+        "REB",
+        "AST",
+        "STL",
+        "BLK",
+        "TOV",
+        "3P%_eff",
+        "EFF",
+        "TP"
+    ]
+}
