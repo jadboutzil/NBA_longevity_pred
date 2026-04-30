@@ -6,12 +6,11 @@ This project provides a simple API to predict whether an NBA player is likely to
 
 ##  Setup (local environment)
 
-### 1. Clone / download the project
-
-Unzip the project folder and navigate into it:
+### 1. Clone the project
 
 ```bash
-cd Test_Data_Science_fait
+git clone https://github.com/jadboutzil/NBA_longevity_pred
+cd NBA_longevity_pred
 ```
 
 ### 2. Create a virtual environment
